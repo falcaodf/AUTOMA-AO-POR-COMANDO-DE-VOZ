@@ -1,4 +1,4 @@
-# AUTOMA-AO-POR-COMANDO-DE-VOZ
+# AUTOMATIZAR-POR-COMANDO-DE-VOZ
 
 Um **assistente virtual por comando de voz** desenvolvido em Python que permite automatizar tarefas simples no seu PC, como abrir sites, contar piadas, pesquisar no Wikipedia e etc.
 
